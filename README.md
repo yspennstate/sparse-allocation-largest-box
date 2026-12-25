@@ -1,5 +1,7 @@
 # The largest box in a sparse random allocation
 
+Zenodo: [doi:10.5281/zenodo.23329394](https://doi.org/10.5281/zenodo.23329394) (all versions).
+
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
 
 Throw m balls into n boxes so that an allocation (y_1, ..., y_n) has probability proportional to
